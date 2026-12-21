@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **17** | 3 | 14 | 0 | `2026-12-21` |
+| **18** | 3 | 15 | 0 | `2026-12-21` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (17)
+### DSA (18)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -31,8 +31,9 @@
 | 0013 | [Maximum Product Subarray In An Array](./DSA/Set-1/maximum-product-subarray-in-an-array) | [CPP](./DSA/Set-1/maximum-product-subarray-in-an-array/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
 | 0014 | [Move Zeros to End](./DSA/Arrays/move-zeros-to-end) | [CPP](./DSA/Arrays/move-zeros-to-end/solution.cpp) | 🟢 Easy | `Arrays` | `2026-09-30` |
 | 0015 | [Next Permutation](./DSA/Set-1/next-permutation) | [CPP](./DSA/Set-1/next-permutation/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0016 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [CPP](./DSA/Arrays/second-largest-element/solution.cpp) | 🟢 Easy | `Arrays` | `2026-11-12` |
-| 0017 | [713. Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [CPP](./DSA/Arrays/union-of-two-sorted-arrays/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-09-30` |
+| 0016 | [Search In Rotated Sorted Array I](./DSA/Set-1/search-in-rotated-sorted-array-i) | [CPP](./DSA/Set-1/search-in-rotated-sorted-array-i/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0017 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [CPP](./DSA/Arrays/second-largest-element/solution.cpp) | 🟢 Easy | `Arrays` | `2026-11-12` |
+| 0018 | [713. Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [CPP](./DSA/Arrays/union-of-two-sorted-arrays/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-09-30` |
 
 ---
 
