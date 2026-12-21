@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **37** | 3 | 34 | 0 | `2026-12-21` |
+| **38** | 3 | 35 | 0 | `2026-12-21` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (37)
+### DSA (38)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -47,12 +47,13 @@
 | 0029 | [Next Permutation](./DSA/Set-1/next-permutation) | [CPP](./DSA/Set-1/next-permutation/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
 | 0030 | [Remove Nth Node From The Back Of The Ll](./DSA/Set-2/remove-nth-node-from-the-back-of-the-ll) | [CPP](./DSA/Set-2/remove-nth-node-from-the-back-of-the-ll/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
 | 0031 | [Reverse A Ll](./DSA/Set-2/reverse-a-ll) | [CPP](./DSA/Set-2/reverse-a-ll/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
-| 0032 | [Search In Rotated Sorted Array I](./DSA/Set-1/search-in-rotated-sorted-array-i) | [CPP](./DSA/Set-1/search-in-rotated-sorted-array-i/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0033 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [CPP](./DSA/Arrays/second-largest-element/solution.cpp) | 🟢 Easy | `Arrays` | `2026-11-12` |
-| 0034 | [Single Number Ii](./DSA/Set-1/single-number---ii) | [CPP](./DSA/Set-1/single-number---ii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0035 | [Single Number Iii](./DSA/Set-1/single-number---iii) | [CPP](./DSA/Set-1/single-number---iii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0036 | [Split Array Largest Sum](./DSA/Set-1/split-array---largest-sum) | [CPP](./DSA/Set-1/split-array---largest-sum/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0037 | [713. Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [CPP](./DSA/Arrays/union-of-two-sorted-arrays/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-09-30` |
+| 0032 | [Reverse Ll In Group Of Given Size K](./DSA/Set-2/reverse-ll-in-group-of-given-size-k) | [CPP](./DSA/Set-2/reverse-ll-in-group-of-given-size-k/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
+| 0033 | [Search In Rotated Sorted Array I](./DSA/Set-1/search-in-rotated-sorted-array-i) | [CPP](./DSA/Set-1/search-in-rotated-sorted-array-i/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0034 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [CPP](./DSA/Arrays/second-largest-element/solution.cpp) | 🟢 Easy | `Arrays` | `2026-11-12` |
+| 0035 | [Single Number Ii](./DSA/Set-1/single-number---ii) | [CPP](./DSA/Set-1/single-number---ii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0036 | [Single Number Iii](./DSA/Set-1/single-number---iii) | [CPP](./DSA/Set-1/single-number---iii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0037 | [Split Array Largest Sum](./DSA/Set-1/split-array---largest-sum) | [CPP](./DSA/Set-1/split-array---largest-sum/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0038 | [713. Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [CPP](./DSA/Arrays/union-of-two-sorted-arrays/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-09-30` |
 
 ---
 
