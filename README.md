@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **48** | 3 | 45 | 0 | `2026-12-21` |
+| **49** | 3 | 46 | 0 | `2026-12-21` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (48)
+### DSA (49)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -37,33 +37,34 @@
 | 0019 | [Largest Rectangle In A Histogram](./DSA/Set-2/largest-rectangle-in-a-histogram) | [CPP](./DSA/Set-2/largest-rectangle-in-a-histogram/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
 | 0020 | [Left Rotate Array by K Places](./DSA/Arrays/left-rotate-array) | [CPP](./DSA/Arrays/left-rotate-array/solution.cpp) | 🟡 Medium | `Arrays` | `2026-11-12` |
 | 0021 | [Left Rotate Array by One](./DSA/Arrays/left-rotate-array-by-one) | [CPP](./DSA/Arrays/left-rotate-array-by-one/solution.cpp) | 🟢 Easy | `Arrays` | `2026-11-12` |
-| 0022 | [Linear Search](./DSA/Arrays/linear-search) | [CPP](./DSA/Arrays/linear-search/solution.cpp) | 🟢 Easy | `Arrays` | `2026-09-30` |
-| 0023 | [Longest Consecutive Sequence In An Array](./DSA/Set-1/longest-consecutive-sequence-in-an-array) | [CPP](./DSA/Set-1/longest-consecutive-sequence-in-an-array/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0024 | [Longest Repeating Character Replacement](./DSA/Set-1/longest-repeating-character-replacement) | [CPP](./DSA/Set-1/longest-repeating-character-replacement/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0025 | [Longest Substring With At Most K Distinct Characters](./DSA/Set-1/longest-substring-with-at-most-k-distinct-characters) | [CPP](./DSA/Set-1/longest-substring-with-at-most-k-distinct-characters/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0026 | [Longest Substring Without Repeating Characters](./DSA/Set-1/longest-substring-without-repeating-characters) | [CPP](./DSA/Set-1/longest-substring-without-repeating-characters/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0027 | [Lru Cache](./DSA/Set-2/lru-cache) | [CPP](./DSA/Set-2/lru-cache/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
-| 0028 | [Majority Element Ii](./DSA/Set-1/majority-element-ii) | [CPP](./DSA/Set-1/majority-element-ii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0029 | [Maximum Consecutive Ones](./DSA/Arrays/maximum-consecutive-ones) | [CPP](./DSA/Arrays/maximum-consecutive-ones/solution.cpp) | 🟢 Easy | `Arrays` | `2026-11-12` |
-| 0030 | [Maximum Product Subarray In An Array](./DSA/Set-1/maximum-product-subarray-in-an-array) | [CPP](./DSA/Set-1/maximum-product-subarray-in-an-array/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0031 | [Median Of 2 Sorted Arrays](./DSA/Set-1/median-of-2-sorted-arrays) | [CPP](./DSA/Set-1/median-of-2-sorted-arrays/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0032 | [Merge Sorted Lists](./DSA/Set-2/merge-sorted-lists-) | [CPP](./DSA/Set-2/merge-sorted-lists-/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
-| 0033 | [Minimum Window Substring](./DSA/Set-1/minimum-window-substring-) | [CPP](./DSA/Set-1/minimum-window-substring-/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0034 | [Move Zeros to End](./DSA/Arrays/move-zeros-to-end) | [CPP](./DSA/Arrays/move-zeros-to-end/solution.cpp) | 🟢 Easy | `Arrays` | `2026-09-30` |
-| 0035 | [Next Greater Element](./DSA/Set-2/next-greater-element) | [CPP](./DSA/Set-2/next-greater-element/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
-| 0036 | [Next Permutation](./DSA/Set-1/next-permutation) | [CPP](./DSA/Set-1/next-permutation/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0037 | [Remove Nth Node From The Back Of The Ll](./DSA/Set-2/remove-nth-node-from-the-back-of-the-ll) | [CPP](./DSA/Set-2/remove-nth-node-from-the-back-of-the-ll/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
-| 0038 | [Reverse A Ll](./DSA/Set-2/reverse-a-ll) | [CPP](./DSA/Set-2/reverse-a-ll/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
-| 0039 | [Reverse Ll In Group Of Given Size K](./DSA/Set-2/reverse-ll-in-group-of-given-size-k) | [CPP](./DSA/Set-2/reverse-ll-in-group-of-given-size-k/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
-| 0040 | [Search In Rotated Sorted Array I](./DSA/Set-1/search-in-rotated-sorted-array-i) | [CPP](./DSA/Set-1/search-in-rotated-sorted-array-i/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0041 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [CPP](./DSA/Arrays/second-largest-element/solution.cpp) | 🟢 Easy | `Arrays` | `2026-11-12` |
-| 0042 | [Single Number Ii](./DSA/Set-1/single-number---ii) | [CPP](./DSA/Set-1/single-number---ii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0043 | [Single Number Iii](./DSA/Set-1/single-number---iii) | [CPP](./DSA/Set-1/single-number---iii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0044 | [Sliding Window Maximum](./DSA/Set-2/sliding-window-maximum) | [CPP](./DSA/Set-2/sliding-window-maximum/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
-| 0045 | [Split Array Largest Sum](./DSA/Set-1/split-array---largest-sum) | [CPP](./DSA/Set-1/split-array---largest-sum/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0046 | [Sum Of Subarray Minimums](./DSA/Set-2/sum-of-subarray-minimums) | [CPP](./DSA/Set-2/sum-of-subarray-minimums/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
-| 0047 | [Trapping Rainwater](./DSA/Set-2/trapping-rainwater) | [CPP](./DSA/Set-2/trapping-rainwater/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
-| 0048 | [713. Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [CPP](./DSA/Arrays/union-of-two-sorted-arrays/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-09-30` |
+| 0022 | [Lfu Cache](./DSA/Set-2/lfu-cache) | [CPP](./DSA/Set-2/lfu-cache/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
+| 0023 | [Linear Search](./DSA/Arrays/linear-search) | [CPP](./DSA/Arrays/linear-search/solution.cpp) | 🟢 Easy | `Arrays` | `2026-09-30` |
+| 0024 | [Longest Consecutive Sequence In An Array](./DSA/Set-1/longest-consecutive-sequence-in-an-array) | [CPP](./DSA/Set-1/longest-consecutive-sequence-in-an-array/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0025 | [Longest Repeating Character Replacement](./DSA/Set-1/longest-repeating-character-replacement) | [CPP](./DSA/Set-1/longest-repeating-character-replacement/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0026 | [Longest Substring With At Most K Distinct Characters](./DSA/Set-1/longest-substring-with-at-most-k-distinct-characters) | [CPP](./DSA/Set-1/longest-substring-with-at-most-k-distinct-characters/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0027 | [Longest Substring Without Repeating Characters](./DSA/Set-1/longest-substring-without-repeating-characters) | [CPP](./DSA/Set-1/longest-substring-without-repeating-characters/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0028 | [Lru Cache](./DSA/Set-2/lru-cache) | [CPP](./DSA/Set-2/lru-cache/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
+| 0029 | [Majority Element Ii](./DSA/Set-1/majority-element-ii) | [CPP](./DSA/Set-1/majority-element-ii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0030 | [Maximum Consecutive Ones](./DSA/Arrays/maximum-consecutive-ones) | [CPP](./DSA/Arrays/maximum-consecutive-ones/solution.cpp) | 🟢 Easy | `Arrays` | `2026-11-12` |
+| 0031 | [Maximum Product Subarray In An Array](./DSA/Set-1/maximum-product-subarray-in-an-array) | [CPP](./DSA/Set-1/maximum-product-subarray-in-an-array/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0032 | [Median Of 2 Sorted Arrays](./DSA/Set-1/median-of-2-sorted-arrays) | [CPP](./DSA/Set-1/median-of-2-sorted-arrays/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0033 | [Merge Sorted Lists](./DSA/Set-2/merge-sorted-lists-) | [CPP](./DSA/Set-2/merge-sorted-lists-/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
+| 0034 | [Minimum Window Substring](./DSA/Set-1/minimum-window-substring-) | [CPP](./DSA/Set-1/minimum-window-substring-/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0035 | [Move Zeros to End](./DSA/Arrays/move-zeros-to-end) | [CPP](./DSA/Arrays/move-zeros-to-end/solution.cpp) | 🟢 Easy | `Arrays` | `2026-09-30` |
+| 0036 | [Next Greater Element](./DSA/Set-2/next-greater-element) | [CPP](./DSA/Set-2/next-greater-element/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
+| 0037 | [Next Permutation](./DSA/Set-1/next-permutation) | [CPP](./DSA/Set-1/next-permutation/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0038 | [Remove Nth Node From The Back Of The Ll](./DSA/Set-2/remove-nth-node-from-the-back-of-the-ll) | [CPP](./DSA/Set-2/remove-nth-node-from-the-back-of-the-ll/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
+| 0039 | [Reverse A Ll](./DSA/Set-2/reverse-a-ll) | [CPP](./DSA/Set-2/reverse-a-ll/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
+| 0040 | [Reverse Ll In Group Of Given Size K](./DSA/Set-2/reverse-ll-in-group-of-given-size-k) | [CPP](./DSA/Set-2/reverse-ll-in-group-of-given-size-k/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
+| 0041 | [Search In Rotated Sorted Array I](./DSA/Set-1/search-in-rotated-sorted-array-i) | [CPP](./DSA/Set-1/search-in-rotated-sorted-array-i/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0042 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [CPP](./DSA/Arrays/second-largest-element/solution.cpp) | 🟢 Easy | `Arrays` | `2026-11-12` |
+| 0043 | [Single Number Ii](./DSA/Set-1/single-number---ii) | [CPP](./DSA/Set-1/single-number---ii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0044 | [Single Number Iii](./DSA/Set-1/single-number---iii) | [CPP](./DSA/Set-1/single-number---iii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0045 | [Sliding Window Maximum](./DSA/Set-2/sliding-window-maximum) | [CPP](./DSA/Set-2/sliding-window-maximum/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
+| 0046 | [Split Array Largest Sum](./DSA/Set-1/split-array---largest-sum) | [CPP](./DSA/Set-1/split-array---largest-sum/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0047 | [Sum Of Subarray Minimums](./DSA/Set-2/sum-of-subarray-minimums) | [CPP](./DSA/Set-2/sum-of-subarray-minimums/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
+| 0048 | [Trapping Rainwater](./DSA/Set-2/trapping-rainwater) | [CPP](./DSA/Set-2/trapping-rainwater/solution.cpp) | ⚪ Unspecified | `Set-2` | `2026-12-21` |
+| 0049 | [713. Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [CPP](./DSA/Arrays/union-of-two-sorted-arrays/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-09-30` |
 
 ---
 
