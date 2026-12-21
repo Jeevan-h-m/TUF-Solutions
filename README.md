@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **29** | 3 | 26 | 0 | `2026-12-21` |
+| **30** | 3 | 27 | 0 | `2026-12-21` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (29)
+### DSA (30)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -43,8 +43,9 @@
 | 0025 | [Search In Rotated Sorted Array I](./DSA/Set-1/search-in-rotated-sorted-array-i) | [CPP](./DSA/Set-1/search-in-rotated-sorted-array-i/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
 | 0026 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [CPP](./DSA/Arrays/second-largest-element/solution.cpp) | 🟢 Easy | `Arrays` | `2026-11-12` |
 | 0027 | [Single Number Ii](./DSA/Set-1/single-number---ii) | [CPP](./DSA/Set-1/single-number---ii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0028 | [Split Array Largest Sum](./DSA/Set-1/split-array---largest-sum) | [CPP](./DSA/Set-1/split-array---largest-sum/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
-| 0029 | [713. Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [CPP](./DSA/Arrays/union-of-two-sorted-arrays/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-09-30` |
+| 0028 | [Single Number Iii](./DSA/Set-1/single-number---iii) | [CPP](./DSA/Set-1/single-number---iii/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0029 | [Split Array Largest Sum](./DSA/Set-1/split-array---largest-sum) | [CPP](./DSA/Set-1/split-array---largest-sum/solution.cpp) | ⚪ Unspecified | `Set-1` | `2026-12-21` |
+| 0030 | [713. Union of two sorted arrays](./DSA/Arrays/union-of-two-sorted-arrays) | [CPP](./DSA/Arrays/union-of-two-sorted-arrays/solution.cpp) | ⚪ Unspecified | `Arrays` | `2026-09-30` |
 
 ---
 
